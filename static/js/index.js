@@ -2,7 +2,7 @@ window.HELP_IMPROVE_VIDEOJS = false;
 
 
 $(document).ready(function() {
-    // Check for click events on the navbar burger icon
+    // Options of every carousel of the page
 
     var options = {
 			slidesToScroll: 1,
@@ -13,7 +13,7 @@ $(document).ready(function() {
 			autoplaySpeed: 5000,
     }
 
-		// Initialize all div with carousel class
+		// Initialize every element with the `carousel` class
     var carousels = bulmaCarousel.attach('.carousel', options);
 	
     bulmaSlider.attach();
