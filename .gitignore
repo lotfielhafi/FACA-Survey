@@ -1,1 +1,4 @@
 *.DS_Store
+
+# The working files of people and agents.
+/_tmp/
